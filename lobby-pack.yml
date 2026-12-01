@@ -1,0 +1,11 @@
+# Ciriland principal lobby pack
+pack: principal
+world: "lobby"
+environment: NORMAL
+spawn: "0.5,76,18.5"
+features:
+  pvp: false
+  mob-spawning: false
+  build: false
+  rtp-villager: true
+  rtp-menu: true
