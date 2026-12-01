@@ -1,0 +1,29 @@
+# Lobby Principal — Ciriland
+
+Lobby central do Ciriland com praça de pedra, castelo, portais para Nether/End, áreas de loja/caixas e NPC cartógrafo de RTP.
+
+## Conteúdo e estado
+
+- Tipo: NORMAL
+- Mundo configurado: `lobby`
+- Spawn de referência: `0.5,76,18.5`
+- Construção: Castelo central, praça panorâmica, caminhos simétricos, iluminação, jardins, portais e bancas decorativas.
+- Interação central: NPC cartógrafo protegido; clique com o botão direito para abrir o menu RTP do CirilandCore.
+
+> Este repositório guarda a especificação e a configuração do lobby. O mundo Minecraft jogável é gerado pelo CirilandCore no servidor e pode ser exportado como ZIP com `/theworld exportlobbies`. Não há um arquivo de mundo binário neste repositório ainda.
+
+## Gerar no servidor
+
+1. Instale o JAR compilado do CirilandCore em `plugins/`.
+2. Reinicie o servidor.
+3. Como administrador, execute `/theworld gerarlobbies` para criar os mundos que ainda não existem.
+4. Para gerar uma nova versão sem apagar os mundos antigos, faça backup e execute `/theworld regenerarlobbies`.
+5. Use `/theworld setspawn principal` se quiser ajustar o ponto de chegada.
+
+## Requisitos
+
+- Paper 26.3
+- Java 25
+- CirilandCore
+
+Projeto Ciriland — mundos de lobby separados do Survival.
