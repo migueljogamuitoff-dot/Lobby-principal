@@ -1,6 +1,6 @@
-# Lobby Principal — Ciriland
+# Lobby Principal — The World SMP
 
-Lobby central do Ciriland com praça de pedra, castelo, portais para Nether/End, áreas de loja/caixas e NPC cartógrafo de RTP.
+Lobby central do The World SMP com praça de pedra, castelo, portais para Nether/End, áreas de loja/caixas e NPC cartógrafo de RTP.
 
 ## Conteúdo e estado
 
@@ -8,13 +8,13 @@ Lobby central do Ciriland com praça de pedra, castelo, portais para Nether/End,
 - Mundo configurado: `lobby`
 - Spawn de referência: `0.5,76,18.5`
 - Construção: Castelo central, praça panorâmica, caminhos simétricos, iluminação, jardins, portais e bancas decorativas.
-- Interação central: NPC cartógrafo protegido; clique com o botão direito para abrir o menu RTP do CirilandCore.
+- Interação central: NPC cartógrafo protegido; clique com o botão direito para abrir o menu RTP do The World SMPCore.
 
-> Este repositório guarda a especificação e a configuração do lobby. O mundo Minecraft jogável é gerado pelo CirilandCore no servidor e pode ser exportado como ZIP com `/theworld exportlobbies`. Não há um arquivo de mundo binário neste repositório ainda.
+> Este repositório guarda a especificação e a configuração do lobby. O mundo Minecraft jogável é gerado pelo The World SMPCore no servidor e pode ser exportado como ZIP com `/theworld exportlobbies`. Não há um arquivo de mundo binário neste repositório ainda.
 
 ## Gerar no servidor
 
-1. Instale o JAR compilado do CirilandCore em `plugins/`.
+1. Instale o JAR compilado do The World SMPCore em `plugins/`.
 2. Reinicie o servidor.
 3. Como administrador, execute `/theworld gerarlobbies` para criar os mundos que ainda não existem.
 4. Para gerar uma nova versão sem apagar os mundos antigos, faça backup e execute `/theworld regenerarlobbies`.
@@ -24,6 +24,6 @@ Lobby central do Ciriland com praça de pedra, castelo, portais para Nether/End,
 
 - Paper 26.3
 - Java 25
-- CirilandCore
+- The World SMPCore
 
-Projeto Ciriland — mundos de lobby separados do Survival.
+Projeto The World SMP — mundos de lobby separados do Survival.
