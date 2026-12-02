@@ -2,10 +2,72 @@
 pack: principal
 world: "lobby"
 environment: NORMAL
-spawn: "0.5,76,18.5"
+world-separation:
+  dedicated-world: true
+  keep-away-from-survival: true
+  never-build-inside-survival: true
+  preserve-existing-survival: true
+map:
+  size: 500
+  theme: "large-medieval-hub"
+  protected-border: true
+  spawn-high-and-panoramic: true
 features:
   pvp: false
   mob-spawning: false
   build: false
+  block-break: false
+  block-place: false
   rtp-villager: true
   rtp-menu: true
+  battle-pass: true
+  battle-pass-progress:
+    playtime: true
+    activities: true
+  battle-pass-tracks:
+    normal: true
+    premium: true
+  premium-track-requires-purchase: true
+  owner-can-claim-all-tracks: true
+npcs:
+  - id: rtp
+    name: "Cartógrafo RTP"
+    action: "/rtp"
+  - id: battle-pass
+    name: "Passe de Batalha"
+    action: "/passe"
+  - id: kits
+    name: "Mestre dos Kits"
+    action: "/kit"
+  - id: shop
+    name: "Mercador"
+    action: "/loja"
+  - id: market
+    name: "Mercado"
+    action: "/mercado"
+  - id: jobs
+    name: "Trabalhos"
+    action: "/jobs"
+  - id: pets
+    name: "Companheiros"
+    action: "/pet"
+  - id: claims
+    name: "Terrenos"
+    action: "/terreno"
+  - id: clans
+    name: "Clãs"
+    action: "/clan"
+  - id: ranking
+    name: "Ranking"
+    action: "/baltop"
+flight:
+  lobby-world:
+    - vip
+    - supervip
+    - admin
+    - dono
+  every-world:
+    - content_creator
+    - promotor
+    - admin
+    - dono
